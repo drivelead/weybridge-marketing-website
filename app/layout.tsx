@@ -26,9 +26,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <Head>
+      {/* <Head>
         <meta name="apple-mobile-web-app-title" content="Weybridge" />
-      </Head>
+      </Head> */}
       <GoogleTagManager gtmId="G-6NBMDNFNHT" />
       <body className={`antialiased text-light ${lexend.variable}`}>
         <Header />
